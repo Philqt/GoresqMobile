@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "GORESQ M'LANG",
+    "slug": "GoresqMobile",
+    "version": "1.5.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "goresqmobile",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/images/icon.png"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0052FF",
+        "foregroundImage": "./assets/images/icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "resize",
+      "versionCode": 6,
+      "package": "com.philtzyyyy.GoresqMobile",
+      "config": {
+        "googleMaps": {
+          "apiKey": "dummy_api_key_to_allow_osm_to_render_without_crashing"
+        }
+      },
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0052FF",
+          "image": "./assets/images/icon.png",
+          "android": {
+            "image": "./assets/images/icon.png",
+            "imageWidth": 160
+          }
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#0b3b8c",
+          "defaultChannel": "goresq-alerts"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a86b803d-731f-45a1-b886-c438b55945ce"
+      }
+    },
+    "owner": "philtzyyyy",
+    "updates": {
+      "url": "https://u.expo.dev/a86b803d-731f-45a1-b886-c438b55945ce"
+    }
+  }
+}
